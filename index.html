@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="to-do, task manager, productivity, planner, checklist, notes, reminder, daily organizer"
+    />
+    <meta name="author" content="Qulu Quluzade Yusif" />
+    <title>Just Do It</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./images/icon-for-tab.png" type="image/png" />
+  </head>
+  <body>
+    <div id="wrapper">
+      <div id="theme-switcher-wrap">
+        <img
+          id="theme-switcher"
+          src="./images/theme-switcher.png"
+          alt="theme-switcher"
+        />
+      </div>
+      <!-- Title -->
+      <div id="title-wrap">
+        <h1 id="title">Just do it</h1>
+      </div>
+      <!-- Task Input -->
+      <div id="task-input">
+        <input
+          id="task-input-field"
+          type="text"
+          placeholder="Add a task"
+          autocomplete="off"
+        />
+        <button id="task-input-button">Add to list</button>
+      </div>
+      <!-- Date -->
+      <div id="date-wrap">
+        <span id="date"></span>
+      </div>
+      <!-- Task List -->
+      <ul id="list"></ul>
+    </div>
+
+    <!-- JS -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
